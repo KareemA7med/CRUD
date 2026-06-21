@@ -1,0 +1,43 @@
+header h1
+{
+    color:#aaaaaa !important;
+}
+.loginSite,.disply
+{
+    background-color: #EEEEEE;
+}
+.loginSite::before,.disply::after
+{
+    content: '';
+    width: 105%;
+    height: 1px;
+    background-color: #a8a7a7;
+    position: absolute;
+    left: -2%;
+}
+.loginSite::before
+{
+    top: -3%;
+}
+.disply::after
+{
+    bottom: -5%;
+}
+.subBtn button:hover,.visit:hover
+{
+    background-color: rgba(17,103,196,.9) !important;
+}
+.upda:hover
+{
+    background-color: #f3be1f !important;
+}
+.descInput label
+{
+    font-size: 20px;
+    font-weight: 700;
+}
+.footer p
+{
+    color: #a8a7a7;
+    font-weight: 700;
+}

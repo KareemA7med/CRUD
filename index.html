@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>Bookmarker</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+        <header>
+            <h1 class=" w-75 my-5 m-auto">Bookmarker</h1>
+        </header>
+
+        <section>
+            <div class=" loginSite w-75 my-5 m-auto p-5 position-relative">
+                <div class="descInput text-center">
+                    <label class="m-3">Site Name</label>
+                </div>
+                <input id="SiteName" type="text" class=" form-control" placeholder="Bookmark Name">
+                <div id="nameAlert" class=" alert alert-danger p-2 my-2 d-none">Name Should be [A-Z] [a-z] {4-10} <br>
+                    ex/Facebook
+                </div>
+                <div class="descInput text-center">
+                    <label class="m-3">Site URL</label>
+                </div>
+                <input id="siteUrl" type="text" class=" form-control" placeholder="Website URL">
+                <div id="urlAlert" class=" alert alert-danger p-2 my-2 d-none">Url Should be ex/https://examble.com </div>
+                <div class="subBtn text-center">
+                    <button disabled id="AddBtn" class=" btn bg-primary text-white my-3 ">Submit</button>
+                </div>
+            </div>
+            <div class="disply w-75 my-5 m-auto p-5 position-relative">
+                <input id="searchInput" class=" m-auto w-50 form-control" placeholder="Search Here">
+                <table class=" table">
+                    <thead>
+                        <th></th>
+                        <th></th>
+                        <th></th>
+                        <th></th>
+                    </thead>
+                    <tbody id="tableBody">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer>
+            <p class="endPargh w-75 my-5 m-auto">© 2026 Bookmarker Inc. (Kareem Ahmed)</p>
+        </footer>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>
